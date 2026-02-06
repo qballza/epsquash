@@ -1,0 +1,44 @@
+# Temporary files
+*.tmp
+*.temp
+*~
+
+# FTP scripts and configs
+ftp_*.txt
+ftp_*.ps1
+test_*.ps1
+upload_*.ps1
+
+# Database files
+*.sql
+*.db
+*.sqlite
+
+# Logs
+*.log
+logs/
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE files
+.vscode/settings.json
+.idea/
+*.swp
+*.swo
+
+# Node modules (if any)
+node_modules/
+
+# PHP error logs
+php_error.log
+
+# Backup files
+*.bak
+*.backup
